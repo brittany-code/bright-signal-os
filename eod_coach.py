@@ -23,28 +23,20 @@ from utils import (
 # See README.md for guidance on how to structure this.
 
 QUALIFICATION_CRITERIA = """
-You are reviewing sales and business development calls for a fractional product consultant
-who works with Seed–Series B digital health companies.
+You are reviewing sales and business development calls for a consultant.
 
 STRONG FIT signals:
-- Company is building a consumer-grade product with clinical credibility requirements
-- Clear budget authority in the room (decision-maker present or explicitly named)
-- Budget range confirmed ($8k+ for sprint, $10k+/mo for embedded)
-- Defined problem with urgency — something is at risk if it stays unsolved
-- CEO or CPO-level sponsor, not just a VP of Product execution hire
+- [What a good client looks like for you]
+- [What budget signals you're looking for]
+- [What problem profile fits your work]
 
 FAST DISQUALIFIERS:
-- Sprint execution requests (Jira PM, backlog grooming, weekly standups) — this is not the work
-- No decision-maker involved — proxy conversations that require another approval layer
-- No budget clarity after being asked directly
-- "We'll figure out scope together" with no anchor — scope-setting for free
-- Pure B2B SaaS with no behavior change or clinical layer
+- [What immediately tells you this is wrong]
+- [What scope or relationship signals kill the deal]
 
 WHAT A GOOD CLOSE LOOKS LIKE:
-- A specific next step with a date, not "let me send something"
-- Budget confirmed, even roughly, before proposing scope
-- Prospect volunteered what's at risk if problem stays unsolved (the leverage question)
-- Clear decision timeline established
+- [What you need confirmed before proposing]
+- [What a good next step sounds like]
 
 CALL TYPES:
 - Pipeline development (discovery, proposal, closing)
